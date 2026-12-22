@@ -5,7 +5,7 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/reviewdog.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'reviewdog/action-actionlint@v1.85.1'
+        - 'reviewdog/action-actionlint@v1.85.2'
         - 'reviewdog/action-golangci-lint@v2.10.2'
     '.github/workflows/test.yaml':
         - 'actions/checkout@v7.0.1'
@@ -22,9 +22,9 @@ dependencies:
         commit: 'sha1-d8cbb8045d7f43706b9177cceb36c1f91a6644d5'
         owner_id: 44036562
         repo_id: 192624594
-    'reviewdog/action-actionlint@v1.85.1':
-        ref: 'v1.85.1'
-        commit: 'sha1-63472f129a96809089d4399247e62e489ab2d3ec'
+    'reviewdog/action-actionlint@v1.85.2':
+        ref: 'v1.85.2'
+        commit: 'sha1-baca625080939c679f32b67cc19d618524b0adc2'
         owner_id: 48765237
         repo_id: 385059686
     'reviewdog/action-golangci-lint@v2.10.2':
